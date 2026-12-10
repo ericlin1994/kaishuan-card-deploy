@@ -1,0 +1,1339 @@
+{
+ "type": "flex",
+ "altText": "凱旋名床 KAI SHUAN｜黃孟姿 電子名片",
+ "contents": {
+  "type": "carousel",
+  "contents": [
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card1-169a4dd6.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "1 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card2-0802e21f.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "2 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card3-7713f0b9.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "3 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card4-1b965dca.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "4 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card5-9181090f.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "5 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card6-7a554407.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "6 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "styles": {
+     "footer": {
+      "backgroundColor": "#3F0F1A"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://kaishuan.cardtaiwan.com/img/card7-4bfda42d.jpg",
+     "size": "full",
+     "aspectRatio": "1080:1919",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "開啟名片",
+      "uri": "https://kaishuan.cardtaiwan.com/"
+     }
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "10px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "7 / 7",
+       "size": "xxs",
+       "color": "#E3C9A6",
+       "align": "center"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-web-2b1bf9b6.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "官方網站",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "官方網站",
+          "uri": "https://kaishuan.com.tw"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-line-w-83fb39f7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "LINE 諮詢",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#FFFFFF",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#5B1825",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "LINE 諮詢",
+          "uri": "https://line.me/R/ti/p/%40757dztth"
+         }
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-map-30c484d1.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "導航門市",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "導航門市",
+          "uri": "https://www.google.com/maps/search/?api=1&query=%E5%87%B1%E6%97%8B%E5%90%8D%E5%BA%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B536%E8%99%9F"
+         }
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "contents": [
+          {
+           "type": "image",
+           "url": "https://kaishuan.cardtaiwan.com/img/icon-share-3e31d6d7.png",
+           "size": "20px",
+           "aspectRatio": "1:1",
+           "aspectMode": "cover",
+           "flex": 0
+          },
+          {
+           "type": "text",
+           "text": "分享名片",
+           "size": "xxs",
+           "weight": "bold",
+           "color": "#5B1825",
+           "wrap": true,
+           "align": "center"
+          }
+         ],
+         "spacing": "xs",
+         "paddingAll": "10px",
+         "backgroundColor": "#F3E7D2",
+         "cornerRadius": "100px",
+         "borderWidth": "1px",
+         "borderColor": "#E3C9A6",
+         "action": {
+          "type": "uri",
+          "label": "分享名片",
+          "uri": "https://kaishuan.cardtaiwan.com/?share=1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
