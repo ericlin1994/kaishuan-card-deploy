@@ -200,6 +200,22 @@ footer{text-align:center;font-size:12px;color:var(--gold);opacity:.9;padding:26p
 #toast{position:fixed;left:50%;bottom:calc(var(--dock-h) + 18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;background:var(--cream);color:var(--wine);padding:10px 18px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;max-width:90vw;text-align:center}
 #toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){.rail-hint .arr{animation:none}html{scroll-behavior:auto}}
+/* 圖片放大（lightbox，移植自 Benson） */
+.beds img,.pillows img,#rail img{cursor:zoom-in}
+#lightbox{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,5,10,.94);cursor:zoom-out;-webkit-tap-highlight-color:transparent}
+#lightbox[hidden]{display:none}
+#lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
+/* ⚠️ 不要用 backdrop-filter：切換照片時行動版瀏覽器常不重繪，按鈕會殘留上一張圖的顏色 */
+#lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;padding:0;border:0;border-radius:50%;background:rgba(63,15,26,.6);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;box-shadow:0 2px 10px rgba(0,0,0,.28)}
+#lightbox .lb-nav:hover{background:rgba(63,15,26,.85)}
+#lightbox .lb-nav[hidden]{display:none}
+#lightbox .lb-prev{left:10px}
+#lightbox .lb-next{right:10px}
+#lightbox .lb-close{position:absolute;top:12px;right:12px;width:42px;height:42px;padding:0;border:0;border-radius:50%;background:rgba(63,15,26,.6);color:#fff;font-size:17px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+#lightbox .lb-close:hover{background:rgba(63,15,26,.85)}
+#lightbox .lb-count{position:absolute;top:22px;left:50%;transform:translateX(-50%);color:#fff;font-size:13px;letter-spacing:.1em;font-variant-numeric:tabular-nums;opacity:.8;pointer-events:none}
+#lightbox .lb-count[hidden]{display:none}
+@media (max-width:420px){#lightbox .lb-nav{width:42px;height:42px;font-size:22px}}
 </style>
 </head>
 <body>
@@ -255,7 +271,7 @@ footer{text-align:center;font-size:12px;color:var(--gold);opacity:.9;padding:26p
   <div class="in">
     <div class="sec-h"><div class="en">Mattress</div><h2 id="beds-h">床墊作品</h2><div class="ln"></div></div>
     <p class="intro">六款床墊，從柔軟服貼到穩定支撐，依你的睡姿與習慣挑一張合適的床。每款皆有五種尺寸可選。</p>
-    <ul class="pgrid">
+    <ul class="pgrid beds">
       <li class="pcard"><img src="img/bed-agro-2446a02f.jpg" width="720" height="720" alt="凱旋德國 AGRO 床墊" loading="lazy" decoding="async"><div class="tx"><i>No. 01</i><h3>凱旋德國 AGRO 床墊</h3><p>單人・單人加大・標準雙人・雙人加大・雙人特大</p></div></li>
       <li class="pcard"><img src="img/bed-900-23fb5339.jpg" width="720" height="720" alt="凱旋摩登 900 床墊" loading="lazy" decoding="async"><div class="tx"><i>No. 02</i><h3>凱旋摩登 900 床墊</h3><p>單人・單人加大・標準雙人・雙人加大・雙人特大</p></div></li>
       <li class="pcard"><img src="img/bed-hard-84ec27fa.jpg" width="720" height="720" alt="凱旋硬式護背床墊" loading="lazy" decoding="async"><div class="tx"><i>No. 03</i><h3>凱旋硬式護背床墊</h3><p>單人・單人加大・標準雙人・雙人加大・雙人特大</p></div></li>
@@ -275,7 +291,7 @@ footer{text-align:center;font-size:12px;color:var(--gold);opacity:.9;padding:26p
     </div>
     <h3 class="sub-h lg" id="pillows-h">枕頭系列</h3>
     <span class="sub-en">Pillow Collection</span>
-    <ul class="plist" aria-labelledby="pillows-h">
+    <ul class="plist pillows" aria-labelledby="pillows-h">
       <li class="pcard"><img src="img/pillow-dupont-3b21a29b.jpg" width="720" height="720" alt="雲柔杜邦記憶枕" loading="lazy" decoding="async"><div class="tx"><i>No. 01</i><h3>雲柔杜邦記憶枕</h3><p><b>高枕</b>　62 × 40 × 11 cm</p><p><b>低枕</b>　62 × 40 × 8 cm</p></div></li>
       <li class="pcard"><img src="img/pillow-coolmemory-1492c6d8.jpg" width="720" height="793" alt="凱旋涼感記憶枕" loading="lazy" decoding="async"><div class="tx"><i>No. 02</i><h3>凱旋涼感記憶枕</h3><p>記憶枕</p></div></li>
       <li class="pcard"><img src="img/pillow-coolscream-6690f8ca.jpg" width="720" height="648" alt="凱旋涼感尖叫枕" loading="lazy" decoding="async"><div class="tx"><i>No. 03</i><h3>凱旋涼感尖叫枕</h3><p><b>高枕</b>　66 × 41 × 12 cm</p><p><b>低枕</b>　69 × 36 × 10.5 cm</p></div></li>
@@ -439,6 +455,92 @@ const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(URL_).then(function(){toast('已複製名片連結')},function(){toast(URL_)});return;}
     toast(URL_);
   });
+})();
+</script>
+<!-- 圖片放大 -->
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="圖片放大">
+  <img id="lightboxImg" alt="">
+  <span class="lb-count" id="lbCount" hidden></span>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="上一張">&#8249;</button>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="下一張">&#8250;</button>
+  <button class="lb-close" id="lbClose" type="button" aria-label="關閉">&#10005;</button>
+</div>
+<script>
+/* 圖片放大：床墊 6 張／枕頭 3 張／rail 7 張名片各一組，切換不跨組。獨立 script，出錯不牽連其他功能。 */
+(function(){
+  try{
+    const box = document.getElementById('lightbox');
+    const big = document.getElementById('lightboxImg');
+    if(!box || !big) return;
+    const btnPrev = document.getElementById('lbPrev'), btnNext = document.getElementById('lbNext');
+    const countEl = document.getElementById('lbCount'), btnClose = document.getElementById('lbClose');
+    const SEL = '.beds, .pillows, #rail';
+    const albumOf = el => {
+      const c = el.closest(SEL);
+      return c ? Array.prototype.slice.call(c.querySelectorAll('img')) : null;
+    };
+    let list = [], idx = 0, prevOverflow = null;
+    const show = i => {
+      if(!list.length) return;
+      idx = (i % list.length + list.length) % list.length;
+      const im = list[idx];
+      big.src = im.currentSrc || im.src;
+      big.alt = im.alt || '';
+      if(countEl){
+        countEl.textContent = (idx + 1) + ' / ' + list.length;
+        countEl.hidden = list.length < 2;
+      }
+    };
+    const step = d => show(idx + d);
+    const close = () => {
+      if(box.hidden) return;
+      box.hidden = true;
+      big.removeAttribute('src');
+      document.body.style.overflow = prevOverflow || '';
+      prevOverflow = null; list = [];
+    };
+    document.addEventListener('click', e => {
+      const t = e.target;
+      if(!t || !t.closest || !box.hidden) return;
+      const img = t.closest('.beds img, .pillows img, #rail img');
+      if(!img || !(img.currentSrc || img.src)) return;
+      list = albumOf(img) || [];
+      if(!list.length) return;
+      if(btnPrev) btnPrev.hidden = btnNext.hidden = list.length < 2;
+      prevOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+      box.hidden = false;
+      show(list.indexOf(img));
+    });
+    box.addEventListener('click', e => {
+      const t = e.target;
+      if(t === big) return;
+      if(t.closest && t.closest('.lb-nav')) return;
+      if(t.closest && t.closest('.lb-close')) return;
+      close();
+    });
+    if(btnClose) btnClose.addEventListener('click', close);
+    if(btnPrev) btnPrev.addEventListener('click', () => step(-1));
+    if(btnNext) btnNext.addEventListener('click', () => step(1));
+    document.addEventListener('keydown', e => {
+      if(box.hidden) return;
+      if(e.key === 'Escape' || e.key === 'Esc') close();
+      else if(e.key === 'ArrowLeft') step(-1);
+      else if(e.key === 'ArrowRight') step(1);
+    });
+    let tx = 0, ty = 0, swiping = false;
+    box.addEventListener('touchstart', e => {
+      if(e.touches.length !== 1) return;
+      tx = e.touches[0].clientX; ty = e.touches[0].clientY; swiping = true;
+    }, {passive:true});
+    box.addEventListener('touchend', e => {
+      if(!swiping) return;
+      swiping = false;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - tx, dy = t.clientY - ty;
+      if(Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    }, {passive:true});
+  }catch(e){}
 })();
 </script>
 </body>
