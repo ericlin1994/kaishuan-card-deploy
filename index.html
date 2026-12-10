@@ -249,11 +249,22 @@ footer{text-align:center;font-size:12px;color:var(--gold);opacity:.9;padding:26p
   upd();
 })();
 </script>
+<script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <script>
+const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https://kaishuan.cardtaiwan.com/）
 (function(){
   var URL_='https://kaishuan.cardtaiwan.com/', TITLE='凱旋名床 KAI SHUAN｜選對一張床，讓生活更輕鬆';
+  var SRC_=encodeURIComponent(URL_+'flex-cards.json?v=2026-12-11a');
+  // 與 flex-cards.json 的「分享名片」同一條：共用中繼頁 ?share=1&c=kaishuan&src=...
+  var SHARE_URL='https://liff.line.me/2011946176-OWaDN0zD?share=1&c=kaishuan&src='+SRC_+'&v=2026-12-11a#share=1&c=kaishuan&src='+SRC_;
+  var inClient=false;
+  try{
+    if(window.liff){liff.init({liffId:LIFF_ID}).then(function(){inClient=liff.isInClient();}).catch(function(e){console.warn('liff.init',e&&e.message||e);});}
+  }catch(e){}
   function toast(t){var e=document.getElementById('toast');e.textContent=t;e.className='on';setTimeout(function(){e.className=''},2200);}
   document.getElementById('share').addEventListener('click',function(){
+    var ua=navigator.userAgent||'';
+    if(inClient||/Line\//i.test(ua)){location.href=SHARE_URL;return;}
     if(navigator.share){navigator.share({title:TITLE,url:URL_}).catch(function(){});return;}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(URL_).then(function(){toast('已複製名片連結')},function(){toast(URL_)});return;}
     toast(URL_);
