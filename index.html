@@ -40,11 +40,10 @@ b,strong{font-weight:700}
 .hero{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;min-height:740px;color:var(--cream);text-align:center;border-radius:0 0 28px 28px;clip-path:inset(0 round 0 0 28px 28px);padding:24px 20px 0;
   background:linear-gradient(160deg,var(--wine-d) 0%,var(--wine) 55%,#2E0A13 100%)}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(120% 85% at 82% -12%,rgba(243,221,166,.22),transparent 62%)}
-#hero2d{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--wine-d)}
-#hero2d img{position:absolute;left:-40px;top:-40px;width:calc(100% + 80px);height:calc(100% + 80px);max-width:none;object-fit:cover;object-position:55% 50%;display:block;will-change:transform;transform:translate3d(0,0,0) scale(1.14);transform-origin:50% 50%;user-select:none;-webkit-user-drag:none}
-#hero2d .h2-sheen{position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,236,196,0) 38%,rgba(255,236,196,.2) 50%,rgba(255,236,196,0) 62%) no-repeat;background-size:260% 100%;background-position:100% 0;mix-blend-mode:soft-light;opacity:.9}
-#hero2d .h2-shade{position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(180deg,rgba(63,15,26,.58) 0,rgba(63,15,26,.34) 70px,rgba(63,15,26,0) 100%)}
-@media (prefers-reduced-motion:reduce){#hero2d .h2-sheen{display:none}#hero2d img{transform:none!important;will-change:auto}}
+#heroVideo{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--wine-d) url(kaishuan-hero-poster.jpg) center/cover no-repeat}
+#heroVideo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;opacity:0;transition:opacity .7s ease}
+#heroVideo.is-playing video{opacity:1}
+#heroVideo::after{content:"";position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(180deg,rgba(63,15,26,.58) 0,rgba(63,15,26,.34) 70px,rgba(63,15,26,0) 100%)}
 .logo,.portrait,.hero-band{position:relative;z-index:2}
 .hero-band{margin:auto -20px 0;padding:84px 20px 22px;background:linear-gradient(180deg,rgba(63,15,26,0) 45%,rgba(63,15,26,.55) 75%,rgba(63,15,26,.72))}
 .hero-band::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:-6%;right:-6%;top:6px;bottom:120px;background:radial-gradient(ellipse 68% 56% at 50% 50%,rgba(58,12,24,.86) 0,rgba(58,12,24,.66) 45%,rgba(58,12,24,.28) 75%,rgba(58,12,24,0) 100%)}
@@ -236,12 +235,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);margin:24px 20px 0;pa
 <div id="pageContent">
 <!-- 1. HERO -->
 <header class="hero" id="top">
-  <div id="hero2d" aria-hidden="true">
-    <img class="h2-bg" src="hero2d/bg.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-    <img class="h2-mid" src="hero2d/mid.webp" alt="" decoding="async" draggable="false">
-    <img class="h2-fg" src="hero2d/fg.webp" alt="" decoding="async" draggable="false">
-    <div class="h2-sheen"></div><div class="h2-shade"></div>
-  </div>
+  <div id="heroVideo" aria-hidden="true"></div>
   <div class="logo">KAI SHUAN<small>凱旋名床</small></div>
   <img class="portrait" src="img/portrait-ks.jpg" alt="凱旋名床 經理 黃孟姿" fetchpriority="high" decoding="async" width="184" height="184">
   <div class="hero-band">
@@ -567,36 +561,43 @@ const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https
   }catch(e){}
 })();
 </script>
-<!--HERO2D_BEGIN-->
+<!--HEROVIDEO_BEGIN-->
 <script>
 (function(){
-  var box=document.getElementById('hero2d'); if(!box) return;
+  var box=document.getElementById('heroVideo'); if(!box) return;
   try{ if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){}
-  var L={bg:box.querySelector('.h2-bg'),mid:box.querySelector('.h2-mid'),fg:box.querySelector('.h2-fg')},
-      sheen=box.querySelector('.h2-sheen'), hero=box.parentNode,
-      K={bg:12,mid:22,fg:36}, tx=0,ty=0,cx=0,cy=0,raf=0;
-  function frame(){
-    raf=0; cx+=(tx-cx)*.12; cy+=(ty-cy)*.12;
-    var m=Math.min(1,Math.sqrt(cx*cx+cy*cy)), s=1.14+.02*m;
-    L.bg.style.transform='translate3d('+(-cx*K.bg).toFixed(2)+'px,'+(-cy*K.bg*.6).toFixed(2)+'px,0) scale(1.14)';
-    L.mid.style.transform='translate3d('+(-cx*K.mid).toFixed(2)+'px,'+(-cy*K.mid*.6).toFixed(2)+'px,0) scale(1.14)';
-    L.fg.style.transform='translate3d('+(-cx*K.fg).toFixed(2)+'px,'+(-cy*K.fg*.6).toFixed(2)+'px,0) scale('+s.toFixed(4)+')';
-    if(Math.abs(tx-cx)>.002||Math.abs(ty-cy)>.002) raf=requestAnimationFrame(frame);
+  try{ var cn=navigator.connection; if(cn && cn.saveData) return; }catch(e){}
+  if(navigator.deviceMemory && navigator.deviceMemory<=2) return;
+  var v=document.createElement('video'), done=false, started=false, timer=0;
+  v.muted=true; v.defaultMuted=true; v.loop=true; v.playsInline=true; v.autoplay=true; v.preload='auto';
+  v.setAttribute('muted',''); v.setAttribute('loop',''); v.setAttribute('playsinline',''); v.setAttribute('webkit-playsinline','');
+  v.setAttribute('aria-hidden','true'); v.setAttribute('tabindex','-1'); v.setAttribute('disablepictureinpicture','');
+  [['kaishuan-hero.mp4','video/mp4'],['kaishuan-hero.webm','video/webm']].forEach(function(x){
+    var s=document.createElement('source'); s.src=x[0]; s.type=x[1]; v.appendChild(s);
+  });
+  function fail(){
+    if(done) return; done=true; clearTimeout(timer);
+    try{ v.pause(); }catch(e){}
+    if(v.parentNode) v.parentNode.removeChild(v);
+    box.classList.remove('is-playing');
   }
-  function kick(){ if(!raf) raf=requestAnimationFrame(frame); }
-  window.addEventListener('mousemove',function(e){
-    tx=(e.clientX/window.innerWidth)*2-1; ty=(e.clientY/window.innerHeight)*2-1; kick();
-  },{passive:true});
-  document.addEventListener('mouseleave',function(){ tx=0;ty=0;kick(); });
-  var sp=0, sraf=0;
-  function sweep(){
-    sraf=0; var h=hero.offsetHeight||1, p=Math.max(0,Math.min(1,(window.pageYOffset||0)/h));
-    sheen.style.backgroundPosition=(100-p*100).toFixed(1)+'% 0';
+  v.addEventListener('error',fail,true);
+  v.addEventListener('canplay',function(){
+    if(started||done) return; started=true; clearTimeout(timer);
+    var pr; try{ pr=v.play(); }catch(e){ fail(); return; }
+    if(pr && pr.then){
+      pr.then(function(){ if(!done){ done=true; box.classList.add('is-playing'); } },fail);
+    }else{ done=true; box.classList.add('is-playing'); }
+  });
+  timer=setTimeout(function(){ if(!started) fail(); },4000);
+  box.appendChild(v);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(!box.contains(v)) return; if(e.isIntersecting){ if(v.paused&&started){ var q=v.play(); if(q&&q.catch) q.catch(function(){}); } } else if(started){ v.pause(); } });
+    },{threshold:0}).observe(box);
   }
-  window.addEventListener('scroll',function(){ if(!sraf) sraf=requestAnimationFrame(sweep); },{passive:true});
-  sweep();
 })();
 </script>
-<!--HERO2D_END-->
+<!--HEROVIDEO_END-->
 </body>
 </html>
