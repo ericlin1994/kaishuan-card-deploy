@@ -37,28 +37,34 @@ a{color:inherit}
 b,strong{font-weight:700}
 .wrap{max-width:520px;margin:0 auto;padding:0 0 30px}
 /* ===== HERO（Benson 骨架：logo／形象照／姓名／職稱／slogan／按鈕列） ===== */
-.hero{position:relative;overflow:hidden;color:var(--cream);text-align:center;border-radius:0 0 28px 28px;padding:24px 20px 22px;
+.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;min-height:740px;color:var(--cream);text-align:center;border-radius:0 0 28px 28px;clip-path:inset(0 round 0 0 28px 28px);padding:24px 20px 0;
   background:linear-gradient(160deg,var(--wine-d) 0%,var(--wine) 55%,#2E0A13 100%)}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(120% 85% at 82% -12%,rgba(243,221,166,.22),transparent 62%)}
-#heroVideo{position:absolute;inset:0;z-index:0;overflow:hidden;background:url(kaishuan-hero-poster.jpg) center/cover no-repeat}
-#heroVideo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-#heroVideo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(63,15,26,.55) 0%,rgba(63,15,26,.45) 45%,rgba(46,10,19,.78) 100%)}
-.logo,.portrait,.name,.role,.slogan,.tags,.actions{position:relative;z-index:2}
+#hero2d{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--wine-d)}
+#hero2d img{position:absolute;left:-40px;top:-40px;width:calc(100% + 80px);height:calc(100% + 80px);max-width:none;object-fit:cover;object-position:55% 50%;display:block;will-change:transform;transform:translate3d(0,0,0) scale(1.14);transform-origin:50% 50%;user-select:none;-webkit-user-drag:none}
+#hero2d .h2-sheen{position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,236,196,0) 38%,rgba(255,236,196,.2) 50%,rgba(255,236,196,0) 62%) no-repeat;background-size:260% 100%;background-position:100% 0;mix-blend-mode:soft-light;opacity:.9}
+#hero2d .h2-shade{position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(180deg,rgba(63,15,26,.58) 0,rgba(63,15,26,.34) 70px,rgba(63,15,26,0) 100%)}
+@media (prefers-reduced-motion:reduce){#hero2d .h2-sheen{display:none}#hero2d img{transform:none!important;will-change:auto}}
+.logo,.portrait,.hero-band{position:relative;z-index:2}
+.hero-band{margin:auto -20px 0;padding:84px 20px 22px;background:linear-gradient(180deg,rgba(63,15,26,0) 45%,rgba(63,15,26,.55) 75%,rgba(63,15,26,.72))}
+.hero-band::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:-6%;right:-6%;top:6px;bottom:120px;background:radial-gradient(ellipse 68% 56% at 50% 50%,rgba(58,12,24,.86) 0,rgba(58,12,24,.66) 45%,rgba(58,12,24,.28) 75%,rgba(58,12,24,0) 100%)}
+.hero-band h1,.hero-band .role,.hero-band .slogan{text-shadow:0 1px 3px rgba(30,6,12,.6),0 0 14px rgba(30,6,12,.45)}
+.logo,.logo small{text-shadow:0 1px 3px rgba(30,6,12,.6),0 0 12px rgba(30,6,12,.4)}
 .logo{font-family:var(--didone);font-weight:600;font-size:20px;letter-spacing:.34em;color:var(--cream);padding-left:.34em}
 .logo small{display:block;margin-top:4px;font-family:var(--serif);font-weight:600;font-size:12px;letter-spacing:.5em;color:var(--gold);padding-left:.5em}
-.portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:18px auto 12px;border-radius:50%;object-fit:cover;object-position:50% 20%;
+.portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:18px auto -24px;border-radius:50%;object-fit:cover;object-position:50% 20%;
   border:2px solid var(--gold-d);box-shadow:0 0 0 5px rgba(243,221,166,.16),0 10px 26px rgba(0,0,0,.4);background:var(--wine);display:block}
 .name{font-family:var(--serif);font-weight:700;font-size:32px;letter-spacing:.2em;line-height:1.3;color:var(--cream);padding-left:.2em}
 .name span{display:block;font-family:var(--didone);font-style:italic;font-weight:700;font-size:18px;letter-spacing:.14em;color:var(--gold)}
-.role{margin-top:2px;font-size:13.5px;letter-spacing:.1em;color:rgba(243,236,225,.96)}
+.role{margin-top:2px;font-weight:600;font-size:14px;text-shadow:0 1px 2px rgba(30,6,12,.9),0 0 8px rgba(30,6,12,.7);letter-spacing:.1em;color:rgba(243,236,225,.96)}
 .slogan{margin:14px auto 0;font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.7;letter-spacing:.1em;color:var(--cream)}
 .slogan{width:fit-content;max-width:100%}
 .slogan i{display:block;font-style:normal;font-family:var(--didone);font-size:26px;line-height:1;color:var(--gold-d);height:16px;overflow:visible}
 .slogan i:first-child{text-align:left;margin-left:-13px;height:12px}.slogan i:last-child{text-align:right;margin-top:2px;height:12px;line-height:.6;margin-right:-12px}
-.slogan .big{display:block;font-size:24px;color:var(--gold)}
-.tags{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;gap:8px;margin:14px 0 0;list-style:none;padding:0}
-.tags li{text-align:center;font-size:12.5px;padding:5px 16px;border-radius:99px;background:rgba(243,236,225,.1);border:1px solid rgba(243,221,166,.4);color:var(--gold);letter-spacing:.08em}
-.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:18px}
+.slogan .big{display:block;font-size:24px;color:#FFE9A8;-webkit-text-stroke:.4px rgba(63,15,26,.9);paint-order:stroke fill;text-shadow:0 1px 2px rgba(20,4,8,.85),0 0 10px rgba(20,4,8,.7),0 0 22px rgba(20,4,8,.5)}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:12px 0 0;list-style:none;padding:0}
+.tags li{text-align:center;font-size:12px;padding:4px 9px;border-radius:99px;background:rgba(63,15,26,.68);border:1px solid rgba(255,233,168,.7);color:#FFE9A8;text-shadow:0 1px 2px rgba(20,4,8,.7);letter-spacing:.08em}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}
 .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:56px;padding:11px 4px;border-radius:14px;text-decoration:none;
   font:700 12.5px/1.2 var(--sans);letter-spacing:.04em;color:var(--cream);border:1px solid rgba(243,221,166,.45);
   background:linear-gradient(180deg,var(--wine-l),var(--wine-d));cursor:pointer;
@@ -230,9 +236,15 @@ footer{text-align:center;font-size:12px;color:var(--muted);margin:24px 20px 0;pa
 <div id="pageContent">
 <!-- 1. HERO -->
 <header class="hero" id="top">
-  <div id="heroVideo" aria-hidden="true"></div>
+  <div id="hero2d" aria-hidden="true">
+    <img class="h2-bg" src="hero2d/bg.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
+    <img class="h2-mid" src="hero2d/mid.webp" alt="" decoding="async" draggable="false">
+    <img class="h2-fg" src="hero2d/fg.webp" alt="" decoding="async" draggable="false">
+    <div class="h2-sheen"></div><div class="h2-shade"></div>
+  </div>
   <div class="logo">KAI SHUAN<small>凱旋名床</small></div>
   <img class="portrait" src="img/portrait-ks.jpg" alt="凱旋名床 經理 黃孟姿" fetchpriority="high" decoding="async" width="184" height="184">
+  <div class="hero-band">
   <h1 class="name">黃孟姿<span>Meng-Tzu</span></h1>
   <p class="role">凱旋名床　經理</p>
   <div class="slogan"><i>“</i><span class="big">選對一張床</span>讓生活更輕鬆<i>”</i></div>
@@ -242,6 +254,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);margin:24px 20px 0;pa
     <a class="btn" data-link="tel" href="tel:+8860800899955"><svg><use href="#i-tel"/></svg>來電諮詢</a>
     <a class="btn" data-link="loc" href="https://kaishuan.com.tw/location/" rel="noopener" target="_blank"><svg><use href="#i-store"/></svg>門市據點</a>
   </nav>
+  </div>
 </header>
 
 <!-- 2. 我們專為誰服務 -->
@@ -554,35 +567,36 @@ const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https
   }catch(e){}
 })();
 </script>
-<!--HEROVIDEO_BEGIN-->
+<!--HERO2D_BEGIN-->
 <script>
 (function(){
-  var box=document.getElementById('heroVideo'); if(!box) return;
-  try{
-    if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var c=navigator.connection;
-    if((c && c.saveData===true) || (navigator.deviceMemory && navigator.deviceMemory<=2)) return;
-  }catch(e){}
-  var v=document.createElement('video'), done=false, timer;
-  v.autoplay=true; v.muted=true; v.defaultMuted=true; v.loop=true; v.playsInline=true;
-  v.setAttribute('autoplay',''); v.setAttribute('muted',''); v.setAttribute('loop',''); v.setAttribute('playsinline','');
-  v.setAttribute('webkit-playsinline',''); v.setAttribute('aria-hidden','true'); v.tabIndex=-1;
-  v.preload='metadata'; v.poster='kaishuan-hero-poster.jpg';
-  ['kaishuan-hero.webm|video/webm','kaishuan-hero.mp4|video/mp4'].forEach(function(s){
-    var p=s.split('|'), e=document.createElement('source'); e.src=p[0]; e.type=p[1]; v.appendChild(e);
-  });
-  function fail(){ if(done) return; done=true; clearTimeout(timer); if(v.parentNode) v.parentNode.removeChild(v); try{v.pause();}catch(e){} }
-  v.addEventListener('error',fail,true);
-  v.lastChild.addEventListener('error',fail);
-  v.addEventListener('canplay',function(){
-    var r; try{ r=v.play(); }catch(e){ return fail(); }
-    if(r && r.then){ r.then(function(){ if(done) return; done=true; clearTimeout(timer); document.documentElement.classList.add('hero-video-ok'); }, fail); }
-    else { done=true; clearTimeout(timer); document.documentElement.classList.add('hero-video-ok'); }
-  },{once:true});
-  timer=setTimeout(fail,4000);
-  box.appendChild(v);
+  var box=document.getElementById('hero2d'); if(!box) return;
+  try{ if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){}
+  var L={bg:box.querySelector('.h2-bg'),mid:box.querySelector('.h2-mid'),fg:box.querySelector('.h2-fg')},
+      sheen=box.querySelector('.h2-sheen'), hero=box.parentNode,
+      K={bg:12,mid:22,fg:36}, tx=0,ty=0,cx=0,cy=0,raf=0;
+  function frame(){
+    raf=0; cx+=(tx-cx)*.12; cy+=(ty-cy)*.12;
+    var m=Math.min(1,Math.sqrt(cx*cx+cy*cy)), s=1.14+.02*m;
+    L.bg.style.transform='translate3d('+(-cx*K.bg).toFixed(2)+'px,'+(-cy*K.bg*.6).toFixed(2)+'px,0) scale(1.14)';
+    L.mid.style.transform='translate3d('+(-cx*K.mid).toFixed(2)+'px,'+(-cy*K.mid*.6).toFixed(2)+'px,0) scale(1.14)';
+    L.fg.style.transform='translate3d('+(-cx*K.fg).toFixed(2)+'px,'+(-cy*K.fg*.6).toFixed(2)+'px,0) scale('+s.toFixed(4)+')';
+    if(Math.abs(tx-cx)>.002||Math.abs(ty-cy)>.002) raf=requestAnimationFrame(frame);
+  }
+  function kick(){ if(!raf) raf=requestAnimationFrame(frame); }
+  window.addEventListener('mousemove',function(e){
+    tx=(e.clientX/window.innerWidth)*2-1; ty=(e.clientY/window.innerHeight)*2-1; kick();
+  },{passive:true});
+  document.addEventListener('mouseleave',function(){ tx=0;ty=0;kick(); });
+  var sp=0, sraf=0;
+  function sweep(){
+    sraf=0; var h=hero.offsetHeight||1, p=Math.max(0,Math.min(1,(window.pageYOffset||0)/h));
+    sheen.style.backgroundPosition=(100-p*100).toFixed(1)+'% 0';
+  }
+  window.addEventListener('scroll',function(){ if(!sraf) sraf=requestAnimationFrame(sweep); },{passive:true});
+  sweep();
 })();
 </script>
-<!--HEROVIDEO_END-->
+<!--HERO2D_END-->
 </body>
 </html>
