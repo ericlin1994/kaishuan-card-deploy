@@ -589,7 +589,7 @@ const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https
       pr.then(function(){ if(!done){ done=true; box.classList.add('is-playing'); } },fail);
     }else{ done=true; box.classList.add('is-playing'); }
   });
-  timer=setTimeout(function(){ if(!started) fail(); },4000);
+  timer=setTimeout(function(){ if(!started) fail(); },8000);
   box.appendChild(v);
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){
