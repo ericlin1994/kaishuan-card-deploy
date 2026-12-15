@@ -40,29 +40,25 @@ b,strong{font-weight:700}
 .hero{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;min-height:740px;color:var(--cream);text-align:center;border-radius:0 0 28px 28px;clip-path:inset(0 round 0 0 28px 28px);padding:24px 20px 0;
   background:linear-gradient(160deg,var(--wine-d) 0%,var(--wine) 55%,#2E0A13 100%)}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(120% 85% at 82% -12%,rgba(243,221,166,.22),transparent 62%)}
-#heroVideo{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--wine-d) url(kaishuan-hero-poster.jpg) center/cover no-repeat}
+#heroVideo{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--wine-d) url(kaishuan-hero-3.jpg) center bottom/cover no-repeat}
 #heroVideo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;opacity:0;transition:opacity .7s ease}
 #heroVideo.is-playing video{opacity:1}
-#heroVideo::after{content:"";position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(180deg,rgba(63,15,26,.58) 0,rgba(63,15,26,.34) 70px,rgba(63,15,26,0) 100%)}
 .logo,.portrait,.hero-band{position:relative;z-index:2}
-.hero-band{margin:auto -20px 0;padding:84px 20px 22px;background:linear-gradient(180deg,rgba(63,15,26,0) 45%,rgba(63,15,26,.55) 75%,rgba(63,15,26,.72))}
-.hero-band::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:-6%;right:-6%;top:6px;bottom:120px;background:radial-gradient(ellipse 68% 56% at 50% 50%,rgba(58,12,24,.86) 0,rgba(58,12,24,.66) 45%,rgba(58,12,24,.28) 75%,rgba(58,12,24,0) 100%)}
-.hero-band h1,.hero-band .role,.hero-band .slogan{text-shadow:0 1px 3px rgba(30,6,12,.6),0 0 14px rgba(30,6,12,.45)}
-.logo,.logo small{text-shadow:0 1px 3px rgba(30,6,12,.6),0 0 12px rgba(30,6,12,.4)}
-.logo{font-family:var(--didone);font-weight:600;font-size:20px;letter-spacing:.34em;color:var(--cream);padding-left:.34em}
-.logo small{display:block;margin-top:4px;font-family:var(--serif);font-weight:600;font-size:12px;letter-spacing:.5em;color:var(--gold);padding-left:.5em}
-.portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:18px auto -24px;border-radius:50%;object-fit:cover;object-position:50% 20%;
+.hero-band{margin:0 -20px 0;padding:24px 20px 22px;flex:1;display:flex;flex-direction:column}
+.logo{font-family:var(--didone);font-weight:600;font-size:20px;letter-spacing:.34em;color:var(--wine-d);padding-left:.34em}
+.logo small{display:block;margin-top:4px;font-family:var(--serif);font-weight:600;font-size:12px;letter-spacing:.5em;color:var(--wine-d);padding-left:.5em}
+.portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:10px auto -24px;border-radius:50%;object-fit:cover;object-position:50% 50%;
   border:2px solid var(--gold-d);box-shadow:0 0 0 5px rgba(243,221,166,.16),0 10px 26px rgba(0,0,0,.4);background:var(--wine);display:block}
-.name{font-family:var(--serif);font-weight:700;font-size:32px;letter-spacing:.2em;line-height:1.3;color:var(--cream);padding-left:.2em}
-.name span{display:block;font-family:var(--didone);font-style:italic;font-weight:700;font-size:18px;letter-spacing:.14em;color:var(--gold)}
-.role{margin-top:2px;font-weight:600;font-size:14px;text-shadow:0 1px 2px rgba(30,6,12,.9),0 0 8px rgba(30,6,12,.7);letter-spacing:.1em;color:rgba(243,236,225,.96)}
-.slogan{margin:14px auto 0;font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.7;letter-spacing:.1em;color:var(--cream)}
+.name{font-family:var(--serif);font-weight:700;font-size:32px;letter-spacing:.2em;line-height:1.3;color:var(--wine-d);padding-left:.2em}
+.name span{display:block;font-family:var(--didone);font-style:italic;font-weight:700;font-size:18px;letter-spacing:.14em;color:var(--wine-d)}
+.role{margin-top:2px;font-weight:700;font-size:14px;letter-spacing:.1em;color:var(--wine-d)}
+.slogan{margin:14px auto 0;font-family:var(--serif);font-weight:900;font-size:17px;line-height:1.7;letter-spacing:.1em;color:var(--wine-d)}
 .slogan{width:fit-content;max-width:100%}
-.slogan i{display:block;font-style:normal;font-family:var(--didone);font-size:26px;line-height:1;color:var(--gold-d);height:16px;overflow:visible}
+.slogan i{display:block;font-style:normal;font-family:var(--didone);font-size:26px;line-height:1;color:var(--wine-d);height:16px;overflow:visible}
 .slogan i:first-child{text-align:left;margin-left:-13px;height:12px}.slogan i:last-child{text-align:right;margin-top:2px;height:12px;line-height:.6;margin-right:-12px}
-.slogan .big{display:block;font-size:24px;color:#FFE9A8;-webkit-text-stroke:.4px rgba(63,15,26,.9);paint-order:stroke fill;text-shadow:0 1px 2px rgba(20,4,8,.85),0 0 10px rgba(20,4,8,.7),0 0 22px rgba(20,4,8,.5)}
-.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:12px 0 0;list-style:none;padding:0}
-.tags li{text-align:center;font-size:12px;padding:4px 9px;border-radius:99px;background:rgba(63,15,26,.68);border:1px solid rgba(255,233,168,.7);color:#FFE9A8;text-shadow:0 1px 2px rgba(20,4,8,.7);letter-spacing:.08em}
+.slogan .big{display:block;font-size:24px;color:var(--wine-d)}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:auto 0 0;list-style:none;padding:0}
+.tags li{text-align:center;font-size:12px;padding:4px 9px;border-radius:99px;background:rgba(63,15,26,.68);border:1px solid rgba(255,233,168,.7);color:#FFE9A8;letter-spacing:.08em}
 .actions{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}
 .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:56px;padding:11px 4px;border-radius:14px;text-decoration:none;
   font:700 12.5px/1.2 var(--sans);letter-spacing:.04em;color:var(--cream);border:1px solid rgba(243,221,166,.45);
@@ -237,7 +233,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);margin:24px 20px 0;pa
 <header class="hero" id="top">
   <div id="heroVideo" aria-hidden="true"></div>
   <div class="logo">KAI SHUAN<small>凱旋名床</small></div>
-  <img class="portrait" src="img/portrait-ks.jpg" alt="凱旋名床 經理 黃孟姿" fetchpriority="high" decoding="async" width="184" height="184">
+  <img class="portrait" src="img/portrait-ks-2.jpg" alt="凱旋名床 經理 黃孟姿" fetchpriority="high" decoding="async" width="184" height="184">
   <div class="hero-band">
   <h1 class="name">黃孟姿<span>Meng-Tzu</span></h1>
   <p class="role">凱旋名床　經理</p>
@@ -564,7 +560,7 @@ const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https
 <!--HEROVIDEO_BEGIN-->
 <script>
 (function(){
-  var box=document.getElementById('heroVideo'); if(!box) return;
+  var box=null; /* production: static hero photo */ if(!box) return;
   try{ if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){}
   try{ var cn=navigator.connection; if(cn && cn.saveData) return; }catch(e){}
   if(navigator.deviceMemory && navigator.deviceMemory<=2) return;
