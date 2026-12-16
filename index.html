@@ -37,7 +37,7 @@ a{color:inherit}
 b,strong{font-weight:700}
 .wrap{max-width:520px;margin:0 auto;padding:0 0 30px}
 /* ===== HERO（Benson 骨架：logo／形象照／姓名／職稱／slogan／按鈕列） ===== */
-.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;min-height:740px;color:var(--cream);text-align:center;border-radius:0 0 28px 28px;clip-path:inset(0 round 0 0 28px 28px);padding:24px 20px 0;
+.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;min-height:660px;color:var(--cream);text-align:center;border-radius:0 0 28px 28px;clip-path:inset(0 round 0 0 28px 28px);padding:24px 20px 0;
   background:linear-gradient(160deg,var(--wine-d) 0%,var(--wine) 55%,#2E0A13 100%)}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(120% 85% at 82% -12%,rgba(243,221,166,.22),transparent 62%)}
 #heroVideo{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--wine-d) url(kaishuan-hero-3.jpg) center bottom/cover no-repeat}
@@ -133,7 +133,7 @@ b,strong{font-weight:700}
 .rail li{flex:0 0 66%;max-width:300px;scroll-snap-align:center}
 .rail.cards li{flex-basis:70%;max-width:320px}
 .rail img{display:block;width:100%;height:auto;border-radius:12px;background:var(--cream);cursor:zoom-in}
-.rail.cards img{aspect-ratio:1080/1919;border:1px solid rgba(91,26,38,.2);box-shadow:0 10px 26px rgba(63,15,26,.28)}
+.rail.cards img{aspect-ratio:1080/1823;object-fit:cover;border:1px solid rgba(91,26,38,.2);box-shadow:0 10px 26px rgba(63,15,26,.28)}
 .w{height:100%;display:flex;flex-direction:column;background:var(--paper);border:1px solid rgba(91,26,38,.14);border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(63,15,26,.1)}
 .w img{border-radius:0;aspect-ratio:1/1;object-fit:contain;background:#fff;border-bottom:1px solid rgba(91,26,38,.1)}
 .w .tx{padding:10px 12px 13px;text-align:center}
@@ -458,9 +458,9 @@ footer{text-align:center;font-size:12px;color:var(--muted);margin:24px 20px 0;pa
 const LIFF_ID = '2011946176-Ey1GWQXz';   // 客戶專屬 LIFF（endpoint = https://kaishuan.cardtaiwan.com/）
 (function(){
   var URL_='https://kaishuan.cardtaiwan.com/', TITLE='凱旋名床 KAI SHUAN｜選對一張床，讓生活更輕鬆';
-  var SRC_=encodeURIComponent(URL_+'flex-cards.json?v=2026-12-11a');
+  var SRC_=encodeURIComponent(URL_+'flex-cards.json?v=2026-12-16a');
   // 與 flex-cards.json 的「分享名片」同一條：共用中繼頁 ?share=1&c=kaishuan&src=...
-  var SHARE_URL='https://liff.line.me/2011946176-OWaDN0zD?share=1&c=kaishuan&src='+SRC_+'&v=2026-12-11a#share=1&c=kaishuan&src='+SRC_;
+  var SHARE_URL='https://liff.line.me/2011946176-OWaDN0zD?share=1&c=kaishuan&src='+SRC_+'&v=2026-12-16a#share=1&c=kaishuan&src='+SRC_;
   var inClient=false;
   try{
     if(window.liff){liff.init({liffId:LIFF_ID}).then(function(){inClient=liff.isInClient();}).catch(function(e){console.warn('liff.init',e&&e.message||e);});}
